@@ -1,5 +1,3 @@
 # DOC CREATORS AI
 
-Prototype for Vietnamese administrative correspondence and reports. Offline-first, source-grounded, human-reviewed. Only synthetic data in this public repository; never commit real records or restricted documents.
-
-Version 0.1 is experimental, not an authorized official-document system.
+Experimental offline-first Vietnamese administrative drafting prototype. Public repository: synthetic data only. Core functions and tests in core.js and tests/core.test.js. Run `node tests/core.test.js`. See docs/RESEARCH.md. Not approved for official or restricted records.

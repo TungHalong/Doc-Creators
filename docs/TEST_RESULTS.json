@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "scope": "pure JavaScript core, executed in V8",
+  "passed": 40,
+  "failed": [],
+  "total": 40,
+  "notTested": [
+    "local model",
+    "browser",
+    "DOCX rendering",
+    "Excel import",
+    "security accreditation"
+  ]
+}
