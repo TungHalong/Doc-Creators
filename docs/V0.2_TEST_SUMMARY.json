@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "package": "DOC-CREATORS-AI-V0.2.zip",
+  "sha256": "9b871304da26b19d45863acdbd518fa8afc8f5f20512fbdefb128e9e60086965",
+  "python": {
+    "passed": 59,
+    "failed": 0,
+    "seconds": 0.773
+  },
+  "gui": {
+    "passed": 1,
+    "platform": "Linux Xvfb, Tkinter",
+    "scope": "startup and synthetic case export"
+  },
+  "archive_integrity": "passed",
+  "model_inference": "not executed; transport mocked",
+  "full_source_synced": false
+}
