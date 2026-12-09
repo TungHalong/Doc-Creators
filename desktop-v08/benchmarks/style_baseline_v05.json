@@ -1,0 +1,449 @@
+{
+  "scope": "editorial heuristic development benchmark, not independent assessment",
+  "dataset_sha256": "a2db746be8f45a201643aaca8e6d6d6e1c95e8281dc49748d111a4e46d97618b",
+  "cases": 32,
+  "exact": 27,
+  "tp": 17,
+  "fp": 2,
+  "fn": 3,
+  "precision": 0.8947368421052632,
+  "recall": 0.85,
+  "results": [
+    {
+      "id": "S01",
+      "expected": [
+        "VAGUE_RESULT"
+      ],
+      "actual": [
+        "VAGUE_RESULT"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S02",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S03",
+      "expected": [
+        "VAGUE_ACTION"
+      ],
+      "actual": [
+        "VAGUE_ACTION"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S04",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S05",
+      "expected": [
+        "VAGUE_TIME"
+      ],
+      "actual": [
+        "VAGUE_TIME"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S06",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S07",
+      "expected": [
+        "ABSOLUTE"
+      ],
+      "actual": [
+        "ABSOLUTE"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S08",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S09",
+      "expected": [
+        "REDUNDANT"
+      ],
+      "actual": [
+        "REDUNDANT"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S10",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S11",
+      "expected": [
+        "COLLOQUIAL"
+      ],
+      "actual": [
+        "COLLOQUIAL"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S12",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S13",
+      "expected": [
+        "MISSING"
+      ],
+      "actual": [
+        "MISSING"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S14",
+      "expected": [
+        "UNAPPROVED_CLAIM"
+      ],
+      "actual": [
+        "UNAPPROVED_CLAIM"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S15",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S16",
+      "expected": [
+        "AUTHORITY_TONE"
+      ],
+      "actual": [
+        "AUTHORITY_TONE"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S17",
+      "expected": [
+        "AUTHORITY_TONE"
+      ],
+      "actual": [
+        "AUTHORITY_TONE"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S18",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S19",
+      "expected": [
+        "NO_DATA_ZERO"
+      ],
+      "actual": [
+        "NO_DATA_ZERO"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S20",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S21",
+      "expected": [
+        "PUNCTUATION"
+      ],
+      "actual": [
+        "PUNCTUATION"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S22",
+      "expected": [
+        "LONG_SENTENCE"
+      ],
+      "actual": [
+        "LONG_SENTENCE"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S23",
+      "expected": [
+        "VAGUE_RESULT"
+      ],
+      "actual": [],
+      "missing": [
+        "VAGUE_RESULT"
+      ],
+      "extra": [],
+      "exact": false,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "id": "S24",
+      "expected": [
+        "NO_DATA_ZERO"
+      ],
+      "actual": [],
+      "missing": [
+        "NO_DATA_ZERO"
+      ],
+      "extra": [],
+      "exact": false,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "id": "S25",
+      "expected": [
+        "AUTHORITY_TONE"
+      ],
+      "actual": [],
+      "missing": [
+        "AUTHORITY_TONE"
+      ],
+      "extra": [],
+      "exact": false,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "id": "S26",
+      "expected": [],
+      "actual": [
+        "AUTHORITY_TONE"
+      ],
+      "missing": [],
+      "extra": [
+        "AUTHORITY_TONE"
+      ],
+      "exact": false,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "id": "S27",
+      "expected": [],
+      "actual": [
+        "UNAPPROVED_CLAIM"
+      ],
+      "missing": [],
+      "extra": [
+        "UNAPPROVED_CLAIM"
+      ],
+      "exact": false,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    {
+      "id": "S28",
+      "expected": [
+        "VAGUE_ACTION",
+        "VAGUE_RESULT",
+        "VAGUE_TIME"
+      ],
+      "actual": [
+        "VAGUE_ACTION",
+        "VAGUE_RESULT",
+        "VAGUE_TIME"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S29",
+      "expected": [
+        "MISSING"
+      ],
+      "actual": [
+        "MISSING"
+      ],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S30",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S31",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "id": "S32",
+      "expected": [],
+      "actual": [],
+      "missing": [],
+      "extra": [],
+      "exact": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    }
+  ]
+}

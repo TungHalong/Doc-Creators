@@ -1,0 +1,13 @@
+{
+  "verified_date": "2026-12-07",
+  "candidates": [
+    {"tag":"qwen3.5:2b","kind":"chat","weights_gb":"2.7–3.1","source":"https://ollama.com/library/qwen3.5","tier":"light comparison"},
+    {"tag":"qwen3.5:4b","kind":"chat","weights_gb":"3.3–4.0","source":"https://ollama.com/library/qwen3.5","tier":"first M1 candidate"},
+    {"tag":"qwen3.5:9b","kind":"chat","weights_gb":"6.6–7.6","source":"https://ollama.com/library/qwen3.5","tier":"higher memory candidate"},
+    {"tag":"qwen3.6:27b","kind":"chat","weights_gb":"18–19","source":"https://ollama.com/library/qwen3.6","tier":"high memory comparison"},
+    {"tag":"qwen3.6:35b","kind":"chat","weights_gb":"23","source":"https://ollama.com/library/qwen3.6","tier":"high memory comparison"},
+    {"tag":"gpt-oss:20b","kind":"chat","weights_gb":"14","source":"https://ollama.com/library/gpt-oss","tier":"reasoning comparison"},
+    {"tag":"qwen3-embedding:0.6b","kind":"embedding","weights_gb":"0.639","source":"https://ollama.com/library/qwen3-embedding:0.6b","tier":"retrieval only"}
+  ],
+  "note":"Published weight sizes, not total memory usage. No capability ranking established. Verify installed digest and actual runtime memory. Never auto-download."
+}

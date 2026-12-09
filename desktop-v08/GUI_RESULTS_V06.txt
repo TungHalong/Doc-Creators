@@ -1,0 +1,1 @@
+{"status": "passed", "tabs": 7, "workflow": "DOCX/XLSX discovery, rule proposal, human review, auto-tests, case-bound candidate lookup, Word/Excel draft, revocation", "data": "synthetic", "dialog_inputs": "mocked; UI widgets and files real"}

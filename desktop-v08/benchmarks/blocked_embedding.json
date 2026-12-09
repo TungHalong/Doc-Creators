@@ -1,0 +1,9 @@
+{
+  "mode": "hybrid_embedding",
+  "model": "qwen3-embedding:0.6b",
+  "dataset_sha256": "a970b0737778cbb4a7efb270659a74e17206b86cab306ab782f26adcef5b8684",
+  "status": "blocked",
+  "cases": [],
+  "limits": "Synthetic small ranking test. Retrieval relevance does not establish applicability. No-gold cases are diagnostic; retrieval is not abstention.",
+  "error": "<urlopen error [Errno 111] Connection refused>"
+}

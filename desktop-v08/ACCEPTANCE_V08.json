@@ -1,0 +1,263 @@
+{
+  "synthetic_bundle": {
+    "nodes": 7,
+    "shared_fields": 24,
+    "bindings": 35,
+    "rules": 3,
+    "file_count": 7,
+    "verified": true
+  },
+  "bundle_demo_ms": 1382.22,
+  "audit": {
+    "database_integrity": "ok",
+    "bad_records": [],
+    "bad_objects": [],
+    "permissions_private": true,
+    "ok": true
+  },
+  "layout_checks": {
+    "D4_decision": true,
+    "D1_report": true,
+    "D5_form": true,
+    "D7_form": true,
+    "D2_submission": true,
+    "D6_lesson": true,
+    "D3_plan": true
+  },
+  "backup_restore": true,
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "retrieval": {
+    "cases": [
+      {
+        "id": "R01",
+        "ranked": [
+          "S1",
+          "S3"
+        ],
+        "gold": [
+          "S1"
+        ],
+        "hit1": 1,
+        "recall3": 1.0,
+        "reciprocal_rank": 1.0,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R02",
+        "ranked": [
+          "S2",
+          "S1"
+        ],
+        "gold": [
+          "S2"
+        ],
+        "hit1": 1,
+        "recall3": 1.0,
+        "reciprocal_rank": 1.0,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R03",
+        "ranked": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "gold": [
+          "S3"
+        ],
+        "hit1": 1,
+        "recall3": 1.0,
+        "reciprocal_rank": 1.0,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R04",
+        "ranked": [
+          "S3",
+          "S2",
+          "S1"
+        ],
+        "gold": [
+          "S1"
+        ],
+        "hit1": 0,
+        "recall3": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R05",
+        "ranked": [
+          "S2",
+          "S1",
+          "S3"
+        ],
+        "gold": [
+          "S2"
+        ],
+        "hit1": 1,
+        "recall3": 1.0,
+        "reciprocal_rank": 1.0,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R06",
+        "ranked": [
+          "S2",
+          "S1"
+        ],
+        "gold": [
+          "S3"
+        ],
+        "hit1": 0,
+        "recall3": 0.0,
+        "reciprocal_rank": 0,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R07",
+        "ranked": [
+          "S2",
+          "S1",
+          "S3"
+        ],
+        "gold": [
+          "S2"
+        ],
+        "hit1": 1,
+        "recall3": 1.0,
+        "reciprocal_rank": 1.0,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R08",
+        "ranked": [
+          "S1",
+          "S3",
+          "S2"
+        ],
+        "gold": [
+          "S1"
+        ],
+        "hit1": 1,
+        "recall3": 1.0,
+        "reciprocal_rank": 1.0,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R09",
+        "ranked": [
+          "S3",
+          "S2",
+          "S1"
+        ],
+        "gold": [
+          "S2",
+          "S3"
+        ],
+        "hit1": 1,
+        "recall3": 1.0,
+        "reciprocal_rank": 1.0,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R10",
+        "ranked": [
+          "S3",
+          "S2",
+          "S1"
+        ],
+        "gold": [
+          "S3"
+        ],
+        "hit1": 1,
+        "recall3": 1.0,
+        "reciprocal_rank": 1.0,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R11",
+        "ranked": [
+          "S3",
+          "S1",
+          "S2"
+        ],
+        "gold": [
+          "S2"
+        ],
+        "hit1": 0,
+        "recall3": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "no_gold_returned": null
+      },
+      {
+        "id": "R12",
+        "ranked": [],
+        "gold": [],
+        "hit1": null,
+        "recall3": null,
+        "reciprocal_rank": null,
+        "no_gold_returned": false
+      }
+    ],
+    "summary": {
+      "hit1": 0.7272727272727273,
+      "recall3": 0.9090909090909091,
+      "mrr": 0.7878787878787878,
+      "positive_cases": 11,
+      "no_gold_returned": 0
+    },
+    "scope": "Development synthetic cases, lexical BM25, no independent adjudication."
+  },
+  "performance": [
+    {
+      "passages": 1000,
+      "queries": 5,
+      "median_ms": 21.59,
+      "max_ms": 29.0,
+      "includes_source_hash_verification": true
+    },
+    {
+      "passages": 5000,
+      "queries": 5,
+      "median_ms": 99.91,
+      "max_ms": 109.53,
+      "includes_source_hash_verification": true
+    },
+    {
+      "passages": 10000,
+      "queries": 5,
+      "median_ms": 206.43,
+      "max_ms": 299.83,
+      "includes_source_hash_verification": true
+    }
+  ],
+  "models": {
+    "qwen3.5:2b": {
+      "status": "blocked",
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "qwen3.5:4b": {
+      "status": "blocked",
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "qwen3.5:9b": {
+      "status": "blocked",
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "qwen3-embedding:0.6b": {
+      "status": "blocked",
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    }
+  },
+  "limitations": [
+    "No real LLM inference or semantic quality score",
+    "No macOS ARM64 build or test",
+    "No specialist-format validation or security accreditation",
+    "Only synthetic data"
+  ]
+}

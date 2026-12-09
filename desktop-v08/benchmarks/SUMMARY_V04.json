@@ -1,0 +1,47 @@
+{
+  "version": "0.4",
+  "rounds": "01-10",
+  "unit_tests": {
+    "passed": 144,
+    "failed": 0,
+    "regression": 101,
+    "new": 43
+  },
+  "rules": {
+    "rules_only": {
+      "cases": 44,
+      "completed": 44,
+      "errors": 0,
+      "exact_matches": 27,
+      "tp": 29,
+      "fp": 9,
+      "fn_including_errors": 8,
+      "precision": 0.7631578947368421,
+      "recall": 0.7837837837837838,
+      "f1": 0.7733333333333334,
+      "scope_correct": 1,
+      "scope_total": 4,
+      "median_seconds": 0.00928,
+      "review_gate": "not_eligible"
+    }
+  },
+  "retrieval": {
+    "cases": 12,
+    "completed": 12,
+    "errors": 0,
+    "positive_cases": 11,
+    "hit1": 0.7272727272727273,
+    "recall3": 0.9090909090909091,
+    "mrr": 0.7878787878787878,
+    "no_gold_returned": 0
+  },
+  "llm_real": {
+    "attempted_candidates": 6,
+    "completed": 0,
+    "status": "blocked_no_ollama"
+  },
+  "embedding_real": "blocked",
+  "writing_real": "blocked",
+  "human_review": "not_performed",
+  "source_sync": "local archive; GitHub status separate"
+}

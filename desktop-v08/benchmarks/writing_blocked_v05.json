@@ -1,0 +1,8 @@
+{
+  "model": "qwen3.5:4b",
+  "dataset_sha256": "422e97592ea652548abbff81187b98eb0e6ea8bcbcb672b1d0be693b253745ef",
+  "status": "blocked",
+  "human_review": "not_performed",
+  "cases": [],
+  "error": "<urlopen error [Errno 111] Connection refused>"
+}

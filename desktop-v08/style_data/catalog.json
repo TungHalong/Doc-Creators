@@ -1,0 +1,867 @@
+{
+  "version": "0.5",
+  "notice": "Khuyến nghị biên tập tự xây dựng, không phải danh mục pháp lý hoặc văn bản mẫu của cơ quan. Các dấu ngoặc vuông là trường cần điền; không được dùng làm dữ kiện.",
+  "terms": [
+    {
+      "term": "Công văn",
+      "meaning": "Văn bản trao đổi công việc hành chính; phân biệt mục đích với tên loại."
+    },
+    {
+      "term": "Báo cáo",
+      "meaning": "Trình bày tình hình, kết quả hoặc vấn đề theo phạm vi và kỳ báo cáo."
+    },
+    {
+      "term": "Kế hoạch",
+      "meaning": "Xác định mục tiêu, nội dung và điều kiện thực hiện đã được giao hoặc đề xuất."
+    },
+    {
+      "term": "Tờ trình",
+      "meaning": "Nêu vấn đề và đề nghị người có thẩm quyền xem xét."
+    },
+    {
+      "term": "Phúc đáp",
+      "meaning": "Trả lời nội dung văn bản đến, đối chiếu từng vấn đề."
+    },
+    {
+      "term": "Giải trình",
+      "meaning": "Làm rõ sự việc, căn cứ, diễn biến; chưa rõ nguyên nhân thì ghi chưa xác minh."
+    },
+    {
+      "term": "Tham gia ý kiến",
+      "meaning": "Nêu ý kiến đã được xác nhận về nội dung cụ thể."
+    },
+    {
+      "term": "Đề xuất",
+      "meaning": "Phương án đưa ra xem xét, chưa phải quyết định."
+    },
+    {
+      "term": "Kiến nghị",
+      "meaning": "Nội dung đề nghị cơ quan có thẩm quyền giải quyết hoặc xem xét."
+    },
+    {
+      "term": "Chấp thuận",
+      "meaning": "Chỉ diễn đạt là đã chấp thuận khi có thông tin xác nhận."
+    },
+    {
+      "term": "Thẩm quyền",
+      "meaning": "Phạm vi được phép quyết định hoặc ban hành; phải có căn cứ."
+    },
+    {
+      "term": "Cơ quan ban hành",
+      "meaning": "Chủ thể đứng tên văn bản; không suy ra từ người soạn."
+    },
+    {
+      "term": "Nơi nhận",
+      "meaning": "Danh sách người hoặc cơ quan nhận đã xác nhận."
+    },
+    {
+      "term": "Cơ quan chủ quản",
+      "meaning": "Cơ quan quản lý trực tiếp nếu áp dụng, không mặc định."
+    },
+    {
+      "term": "Số, ký hiệu",
+      "meaning": "Định danh văn bản do văn thư hoặc nguồn đã xác nhận cung cấp."
+    },
+    {
+      "term": "Trích yếu",
+      "meaning": "Tóm lược đúng nội dung chính, không thay thế toàn văn."
+    },
+    {
+      "term": "Căn cứ",
+      "meaning": "Nguồn hỗ trợ lập luận; phải kiểm tra hiệu lực và phạm vi áp dụng."
+    },
+    {
+      "term": "Văn bản đến",
+      "meaning": "Tài liệu cơ quan tiếp nhận để xử lý hoặc biết thông tin."
+    },
+    {
+      "term": "Văn bản đi",
+      "meaning": "Tài liệu cơ quan dự kiến ban hành hoặc đã ban hành; phân biệt trạng thái."
+    },
+    {
+      "term": "Dự thảo",
+      "meaning": "Văn bản chưa hoàn tất quy trình phê duyệt."
+    },
+    {
+      "term": "Phụ lục",
+      "meaning": "Nội dung chi tiết kèm theo văn bản, có liên kết dữ liệu."
+    },
+    {
+      "term": "Hồ sơ",
+      "meaning": "Tập tài liệu cùng vụ việc hoặc nhiệm vụ, quản lý phiên bản."
+    },
+    {
+      "term": "Kỳ báo cáo",
+      "meaning": "Khoảng thời gian mà dữ liệu phản ánh."
+    },
+    {
+      "term": "Thời điểm chốt số liệu",
+      "meaning": "Mốc xác định dữ liệu được tính vào báo cáo."
+    },
+    {
+      "term": "Số lũy kế",
+      "meaning": "Giá trị tích lũy trong phạm vi thời gian xác định, tránh cộng trùng."
+    },
+    {
+      "term": "Chỉ tiêu",
+      "meaning": "Giá trị mục tiêu hoặc tiêu chuẩn đã xác định, không phải kết quả."
+    },
+    {
+      "term": "Kết quả thực hiện",
+      "meaning": "Sản phẩm hoặc tình trạng thực tế đã được xác nhận."
+    },
+    {
+      "term": "Tiến độ",
+      "meaning": "Trạng thái thực hiện so với mốc thời gian hoặc kế hoạch."
+    },
+    {
+      "term": "Hạn chế",
+      "meaning": "Vấn đề tồn tại có căn cứ; không suy diễn."
+    },
+    {
+      "term": "Nguyên nhân",
+      "meaning": "Yếu tố giải thích đã được xác minh; phân biệt giả thuyết."
+    },
+    {
+      "term": "Biện pháp khắc phục",
+      "meaning": "Hành động đã được xác định hoặc đề xuất; ghi rõ trạng thái."
+    },
+    {
+      "term": "Phối hợp",
+      "meaning": "Trao đổi và thực hiện phần việc theo trách nhiệm được xác định."
+    },
+    {
+      "term": "Đôn đốc",
+      "meaning": "Nhắc tiến độ trong phạm vi trách nhiệm, không tự đặt thời hạn."
+    },
+    {
+      "term": "Thường xuyên",
+      "meaning": "Tính chất lặp lại; cần nêu chu kỳ nếu nguồn có quy định."
+    },
+    {
+      "term": "Đột xuất",
+      "meaning": "Phát sinh ngoài lịch định kỳ; ghi rõ thời điểm và phạm vi."
+    },
+    {
+      "term": "Sơ kết",
+      "meaning": "Đánh giá một giai đoạn thực hiện và đề xuất bước tiếp theo."
+    },
+    {
+      "term": "Tổng kết",
+      "meaning": "Đánh giá toàn bộ kỳ hoặc chương trình xác định."
+    },
+    {
+      "term": "Chuyên đề",
+      "meaning": "Phạm vi một chủ đề xác định, tránh mở rộng sang nhiệm vụ khác."
+    },
+    {
+      "term": "Tổng hợp",
+      "meaning": "Kết nối nguồn cùng phạm vi, loại bỏ trùng và giải trình khác biệt."
+    },
+    {
+      "term": "Xác minh",
+      "meaning": "Đối chiếu sự kiện hoặc số liệu với nguồn phù hợp."
+    },
+    {
+      "term": "Đối chiếu",
+      "meaning": "So sánh nội dung giữa các nguồn hoặc yêu cầu với câu trả lời."
+    },
+    {
+      "term": "Phê duyệt",
+      "meaning": "Trạng thái được người có thẩm quyền xác nhận; không đồng nhất với góp ý."
+    },
+    {
+      "term": "Hiệu lực",
+      "meaning": "Khoảng thời gian và phạm vi áp dụng đã được xác minh."
+    },
+    {
+      "term": "Bảo lưu",
+      "meaning": "Giữ lại ý kiến hoặc dữ liệu theo nội dung xác nhận."
+    },
+    {
+      "term": "Tạm thời",
+      "meaning": "Trạng thái chưa hoàn tất; phải ghi rõ điều kiện nếu đã biết."
+    },
+    {
+      "term": "Chưa có dữ liệu",
+      "meaning": "Không đủ dữ kiện để kết luận; không thay bằng số không."
+    },
+    {
+      "term": "Không phát sinh",
+      "meaning": "Kết luận về phạm vi đã kiểm tra, không đồng nghĩa chưa có dữ liệu."
+    },
+    {
+      "term": "Đính chính",
+      "meaning": "Sửa nội dung cụ thể theo căn cứ xác nhận, lưu phiên bản."
+    },
+    {
+      "term": "Văn thư",
+      "meaning": "Nghiệp vụ tiếp nhận, đăng ký, chuyển giao, phát hành và quản lý văn bản."
+    },
+    {
+      "term": "Lưu trữ",
+      "meaning": "Quản lý, bảo quản và khai thác tài liệu theo quy định áp dụng."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "report_periodic",
+      "kind": "report",
+      "title": "Báo cáo định kỳ",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Phạm vi, kỳ báo cáo",
+          "required": true
+        },
+        {
+          "id": "results",
+          "title": "Kết quả thực hiện",
+          "required": true
+        },
+        {
+          "id": "limits",
+          "title": "Hạn chế, nguyên nhân",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Nhiệm vụ, kiến nghị",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "report_urgent",
+      "kind": "report",
+      "title": "Báo cáo nhanh",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Thời điểm, phạm vi thông tin",
+          "required": true
+        },
+        {
+          "id": "results",
+          "title": "Tình hình đã xác minh",
+          "required": true
+        },
+        {
+          "id": "unknown",
+          "title": "Nội dung chưa xác minh",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Kiến nghị hoặc bước tiếp theo",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "report_ad_hoc",
+      "kind": "report",
+      "title": "Báo cáo đột xuất",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Lý do, phạm vi báo cáo",
+          "required": true
+        },
+        {
+          "id": "results",
+          "title": "Nội dung, kết quả",
+          "required": true
+        },
+        {
+          "id": "unknown",
+          "title": "Vấn đề chưa xác minh",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Đề xuất, kiến nghị",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "report_topic",
+      "kind": "report",
+      "title": "Báo cáo chuyên đề",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Phạm vi chuyên đề",
+          "required": true
+        },
+        {
+          "id": "results",
+          "title": "Kết quả theo nội dung",
+          "required": true
+        },
+        {
+          "id": "limits",
+          "title": "Đánh giá, hạn chế, nguyên nhân",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Đề xuất, kiến nghị",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "report_interim",
+      "kind": "report",
+      "title": "Báo cáo sơ kết",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Phạm vi giai đoạn",
+          "required": true
+        },
+        {
+          "id": "results",
+          "title": "Kết quả giai đoạn",
+          "required": true
+        },
+        {
+          "id": "limits",
+          "title": "Đánh giá, hạn chế",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Nội dung giai đoạn tiếp theo",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "report_final",
+      "kind": "report",
+      "title": "Báo cáo tổng kết",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Phạm vi, kỳ tổng kết",
+          "required": true
+        },
+        {
+          "id": "results",
+          "title": "Kết quả thực hiện",
+          "required": true
+        },
+        {
+          "id": "limits",
+          "title": "Hạn chế, nguyên nhân",
+          "required": false
+        },
+        {
+          "id": "lessons",
+          "title": "Kinh nghiệm đã xác nhận",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Kiến nghị",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "report_progress",
+      "kind": "report",
+      "title": "Báo cáo tiến độ",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Mốc chốt tiến độ",
+          "required": true
+        },
+        {
+          "id": "results",
+          "title": "Nội dung đã thực hiện",
+          "required": true
+        },
+        {
+          "id": "pending",
+          "title": "Nội dung còn lại",
+          "required": false
+        },
+        {
+          "id": "limits",
+          "title": "Vướng mắc",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Kiến nghị",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "report_summary",
+      "kind": "report",
+      "title": "Báo cáo tổng hợp",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Nguồn và phạm vi tổng hợp",
+          "required": true
+        },
+        {
+          "id": "results",
+          "title": "Kết quả tổng hợp",
+          "required": true
+        },
+        {
+          "id": "conflict",
+          "title": "Số liệu chưa thống nhất",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Đề xuất",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "reply_general",
+      "kind": "reply",
+      "title": "Công văn phúc đáp",
+      "sections": [
+        {
+          "id": "answers",
+          "title": "Nội dung trả lời",
+          "required": true
+        },
+        {
+          "id": "pending",
+          "title": "Nội dung chưa có ý kiến",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Đề nghị hoặc thông tin bổ sung",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "reply_comment",
+      "kind": "comment",
+      "title": "Công văn góp ý",
+      "sections": [
+        {
+          "id": "answers",
+          "title": "Ý kiến theo nội dung",
+          "required": true
+        },
+        {
+          "id": "pending",
+          "title": "Nội dung chưa được xác nhận",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Kiến nghị",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "clarify",
+      "kind": "clarify",
+      "title": "Báo cáo giải trình",
+      "sections": [
+        {
+          "id": "scope",
+          "title": "Sự việc, phạm vi",
+          "required": true
+        },
+        {
+          "id": "facts",
+          "title": "Diễn biến, dữ kiện",
+          "required": true
+        },
+        {
+          "id": "cause",
+          "title": "Nguyên nhân đã xác minh",
+          "required": false
+        },
+        {
+          "id": "unknown",
+          "title": "Nội dung chưa xác minh",
+          "required": false
+        },
+        {
+          "id": "next",
+          "title": "Đề xuất",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "plan",
+      "kind": "plan",
+      "title": "Kế hoạch hành chính",
+      "sections": [
+        {
+          "id": "goals",
+          "title": "Mục đích, yêu cầu",
+          "required": true
+        },
+        {
+          "id": "tasks",
+          "title": "Nội dung dự kiến",
+          "required": true
+        },
+        {
+          "id": "conditions",
+          "title": "Điều kiện, thời gian đã xác nhận",
+          "required": false
+        },
+        {
+          "id": "responsibility",
+          "title": "Trách nhiệm được xác nhận",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    },
+    {
+      "id": "submission",
+      "kind": "submission",
+      "title": "Tờ trình",
+      "sections": [
+        {
+          "id": "issue",
+          "title": "Vấn đề trình xem xét",
+          "required": true
+        },
+        {
+          "id": "basis",
+          "title": "Căn cứ, thực trạng",
+          "required": false
+        },
+        {
+          "id": "proposal",
+          "title": "Nội dung đề nghị",
+          "required": true
+        },
+        {
+          "id": "conditions",
+          "title": "Điều kiện, giới hạn",
+          "required": false
+        }
+      ],
+      "status": "editorial_suggestion"
+    }
+  ],
+  "phrases": [
+    {
+      "relation": "up",
+      "kinds": [
+        "reply",
+        "comment",
+        "clarify",
+        "report",
+        "submission"
+      ],
+      "purpose": "Mở đầu",
+      "text": "Liên quan đến [văn bản đã xác nhận], [cơ quan] báo cáo nội dung như sau."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "report"
+      ],
+      "purpose": "Kết quả",
+      "text": "Kết quả thực hiện được tổng hợp theo [phạm vi đã xác nhận]."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "report"
+      ],
+      "purpose": "Kỳ báo cáo",
+      "text": "Số liệu phản ánh trong kỳ [kỳ báo cáo]."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "report"
+      ],
+      "purpose": "Tiến độ",
+      "text": "Tính đến [mốc chốt], [kết quả đã xác nhận]."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "report"
+      ],
+      "purpose": "Hạn chế",
+      "text": "Qua đối chiếu, còn [hạn chế đã xác nhận]."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "report",
+        "clarify"
+      ],
+      "purpose": "Nguyên nhân",
+      "text": "Nguyên nhân được xác định trên cơ sở [căn cứ]."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "clarify"
+      ],
+      "purpose": "Chưa xác minh",
+      "text": "Nội dung [vấn đề] hiện chưa đủ căn cứ để kết luận."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "report",
+        "reply"
+      ],
+      "purpose": "Kiến nghị",
+      "text": "Kính đề nghị [cơ quan có thẩm quyền] xem xét [nội dung]."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "submission"
+      ],
+      "purpose": "Đề xuất",
+      "text": "[Cơ quan] trình [chủ thể có thẩm quyền] xem xét [phương án]."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "comment"
+      ],
+      "purpose": "Góp ý",
+      "text": "Đối với [mục được góp ý], ý kiến đã xác nhận như sau: [ý kiến]."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Chưa có ý kiến",
+      "text": "Đối với [nội dung], hiện chưa có ý kiến chính thức được xác nhận."
+    },
+    {
+      "relation": "up",
+      "kinds": [
+        "report"
+      ],
+      "purpose": "Số liệu",
+      "text": "Chi tiết số liệu theo [phụ lục đã kiểm tra]."
+    },
+    {
+      "relation": "peer",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Mở đầu",
+      "text": "Liên quan đến [văn bản đến], [cơ quan] trao đổi như sau."
+    },
+    {
+      "relation": "peer",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Phối hợp",
+      "text": "Đề nghị [cơ quan] phối hợp về [nội dung đã xác nhận]."
+    },
+    {
+      "relation": "peer",
+      "kinds": [
+        "comment"
+      ],
+      "purpose": "Góp ý",
+      "text": "Đề nghị xem xét điều chỉnh [mục] theo [ý kiến được duyệt]."
+    },
+    {
+      "relation": "peer",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Thông tin",
+      "text": "Cung cấp thông tin về [nội dung, phạm vi]."
+    },
+    {
+      "relation": "peer",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Làm rõ",
+      "text": "Để có cơ sở tổng hợp, đề nghị làm rõ [vấn đề]."
+    },
+    {
+      "relation": "peer",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Tiến độ",
+      "text": "Đề nghị phản hồi về [nội dung] theo [mốc đã xác nhận]."
+    },
+    {
+      "relation": "peer",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Chưa xác minh",
+      "text": "Nội dung này cần được đối chiếu thêm với [nguồn]."
+    },
+    {
+      "relation": "peer",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Kết thúc",
+      "text": "Đề nghị phối hợp trao đổi về [vấn đề còn lại]."
+    },
+    {
+      "relation": "down",
+      "kinds": [
+        "reply",
+        "plan"
+      ],
+      "purpose": "Triển khai",
+      "text": "Đề nghị thực hiện [nội dung] theo [căn cứ đã xác nhận]."
+    },
+    {
+      "relation": "down",
+      "kinds": [
+        "plan"
+      ],
+      "purpose": "Phạm vi",
+      "text": "Nội dung triển khai áp dụng đối với [đối tượng đã xác định]."
+    },
+    {
+      "relation": "down",
+      "kinds": [
+        "plan"
+      ],
+      "purpose": "Trách nhiệm",
+      "text": "Trách nhiệm thực hiện theo [phân công đã được xác nhận]."
+    },
+    {
+      "relation": "down",
+      "kinds": [
+        "plan",
+        "reply"
+      ],
+      "purpose": "Báo cáo",
+      "text": "Đề nghị tổng hợp [nội dung] theo [thời hạn đã xác nhận]."
+    },
+    {
+      "relation": "down",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Đôn đốc",
+      "text": "Đề nghị rà soát tiến độ đối với [nội dung được giao]."
+    },
+    {
+      "relation": "down",
+      "kinds": [
+        "reply"
+      ],
+      "purpose": "Giải đáp",
+      "text": "Đối với [vấn đề], nội dung trả lời đã được xác nhận là [nội dung]."
+    },
+    {
+      "relation": "any",
+      "kinds": [
+        "report"
+      ],
+      "purpose": "Tách kỳ",
+      "text": "Không gộp số liệu khác kỳ nếu chưa thống nhất phạm vi."
+    },
+    {
+      "relation": "any",
+      "kinds": [
+        "report"
+      ],
+      "purpose": "Chưa có dữ liệu",
+      "text": "Chưa có dữ liệu xác minh đối với [chỉ tiêu]."
+    },
+    {
+      "relation": "any",
+      "kinds": [
+        "clarify"
+      ],
+      "purpose": "Phân biệt",
+      "text": "Phân biệt nội dung đã xác minh và nội dung còn cần đối chiếu."
+    },
+    {
+      "relation": "any",
+      "kinds": [
+        "plan"
+      ],
+      "purpose": "Đề xuất",
+      "text": "Thời gian dự kiến: [thời gian đã xác nhận là dự kiến]."
+    },
+    {
+      "relation": "any",
+      "kinds": [
+        "submission"
+      ],
+      "purpose": "Điều kiện",
+      "text": "Nội dung còn cần làm rõ: [điều kiện chưa xác định]."
+    },
+    {
+      "relation": "any",
+      "kinds": [
+        "comment"
+      ],
+      "purpose": "Quan điểm",
+      "text": "Chỉ ghi ý kiến của cơ quan khi đã được xác nhận."
+    }
+  ],
+  "relations": {
+    "up": {
+      "title": "Gửi cấp trên",
+      "guidance": "Báo cáo, trình hoặc đề nghị xem xét; không tự quyết thay cơ quan cấp trên."
+    },
+    "peer": {
+      "title": "Gửi ngang cấp",
+      "guidance": "Trao đổi, đề nghị phối hợp; không mặc định có thẩm quyền ra lệnh."
+    },
+    "down": {
+      "title": "Gửi cấp dưới",
+      "guidance": "Chỉ dùng giọng chỉ đạo khi phạm vi giao nhiệm vụ và thẩm quyền đã được xác nhận."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://chinhphu.vn/?docid=199378&pageid=27160",
+      "scope": "Nghị định 30/2020/NĐ-CP, 05-03-2020: khung công tác văn thư; không quy định bắt buộc các dàn ý ở đây."
+    },
+    {
+      "url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-ve-cong-tac-van-thu-quan-ly-van-ban-the-thuc-ky-thuat-trinh-bay-van-ban-ban-sao-van-ban-viet-hoa-mau-trinh-bay-van-ban-hanh-chinh-119251023153016706.htm",
+      "scope": "Tổng quan 07-10-2026: phân biệt văn bản hành chính và chuyên ngành, trách nhiệm và thẩm quyền."
+    }
+  ]
+}

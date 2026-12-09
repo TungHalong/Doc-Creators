@@ -1,0 +1,1 @@
+{"status": "passed", "tabs": 8, "workflow": "multi-source review, pending gate, human review, product-specific DOCX, complete XLSX matrix and review snapshot", "data": "synthetic", "dialog_inputs": "mocked; UI widgets and files real"}

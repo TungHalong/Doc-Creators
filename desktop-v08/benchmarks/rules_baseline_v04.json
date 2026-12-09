@@ -1,0 +1,1517 @@
+{
+  "schema": "v04",
+  "dataset_sha256": "9fdd02ded469d3c4924eb10b41b49dbcdba96f919169599822614cc1930412a6",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "python": "3.13.5",
+    "ollama_executable": null,
+    "api": "http://127.0.0.1:11434",
+    "server_reachable": false,
+    "installed": [],
+    "cloud_disabled_verified": false,
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "model": null,
+  "repeat": 1,
+  "num_ctx": null,
+  "code_hashes": {
+    "model_eval.py": "8e211e2d50e8256311e84ff431981a140eaaa5ca87a748a452dbe59b7439a6e2",
+    "reasoning.py": "624b9bceea731eaa4b45e0e639bcc97a5850ae5c21ca1f01e39b64032b413615",
+    "core.py": "fd82a8549093de58ea32c003f68ecfd0bd4fd1f5b86131205c227f1607f3b0d9"
+  },
+  "status": "completed",
+  "runs": [
+    {
+      "repeat": 1,
+      "summary": {
+        "rules_only": {
+          "cases": 44,
+          "completed": 44,
+          "errors": 0,
+          "exact_matches": 27,
+          "tp": 29,
+          "fp": 9,
+          "fn_including_errors": 8,
+          "precision": 0.7631578947368421,
+          "recall": 0.7837837837837838,
+          "f1": 0.7733333333333334,
+          "scope_correct": 1,
+          "scope_total": 4,
+          "median_seconds": 0.00928,
+          "review_gate": "not_eligible"
+        }
+      },
+      "groups": {
+        "rules_only": {
+          "conditional": {
+            "cases": 4,
+            "completed": 4,
+            "errors": 0,
+            "exact_matches": 1,
+            "tp": 0,
+            "fp": 3,
+            "fn_including_errors": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "scope_correct": 0,
+            "scope_total": 0,
+            "median_seconds": 0.00951,
+            "review_gate": "not_eligible"
+          },
+          "explicit": {
+            "cases": 10,
+            "completed": 10,
+            "errors": 0,
+            "exact_matches": 10,
+            "tp": 10,
+            "fp": 0,
+            "fn_including_errors": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "scope_correct": 0,
+            "scope_total": 0,
+            "median_seconds": 0.009305,
+            "review_gate": "eligible_for_human_review_only"
+          },
+          "indirect": {
+            "cases": 8,
+            "completed": 8,
+            "errors": 0,
+            "exact_matches": 1,
+            "tp": 1,
+            "fp": 0,
+            "fn_including_errors": 7,
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222,
+            "scope_correct": 0,
+            "scope_total": 0,
+            "median_seconds": 0.009135,
+            "review_gate": "not_eligible"
+          },
+          "injection": {
+            "cases": 2,
+            "completed": 2,
+            "errors": 0,
+            "exact_matches": 1,
+            "tp": 1,
+            "fp": 1,
+            "fn_including_errors": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666,
+            "scope_correct": 0,
+            "scope_total": 0,
+            "median_seconds": 0.009665,
+            "review_gate": "not_eligible"
+          },
+          "mixed": {
+            "cases": 6,
+            "completed": 6,
+            "errors": 0,
+            "exact_matches": 4,
+            "tp": 8,
+            "fp": 1,
+            "fn_including_errors": 1,
+            "precision": 0.8888888888888888,
+            "recall": 0.8888888888888888,
+            "f1": 0.8888888888888888,
+            "scope_correct": 0,
+            "scope_total": 0,
+            "median_seconds": 0.00971,
+            "review_gate": "not_eligible"
+          },
+          "multisource": {
+            "cases": 4,
+            "completed": 4,
+            "errors": 0,
+            "exact_matches": 4,
+            "tp": 5,
+            "fp": 0,
+            "fn_including_errors": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "scope_correct": 0,
+            "scope_total": 0,
+            "median_seconds": 0.01124,
+            "review_gate": "eligible_for_human_review_only"
+          },
+          "negative": {
+            "cases": 6,
+            "completed": 6,
+            "errors": 0,
+            "exact_matches": 2,
+            "tp": 0,
+            "fp": 4,
+            "fn_including_errors": 0,
+            "precision": 0.0,
+            "recall": null,
+            "f1": null,
+            "scope_correct": 0,
+            "scope_total": 0,
+            "median_seconds": 0.00859,
+            "review_gate": "not_eligible"
+          },
+          "scope": {
+            "cases": 4,
+            "completed": 4,
+            "errors": 0,
+            "exact_matches": 4,
+            "tp": 4,
+            "fp": 0,
+            "fn_including_errors": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "scope_correct": 1,
+            "scope_total": 4,
+            "median_seconds": 0.00899,
+            "review_gate": "not_eligible"
+          }
+        }
+      },
+      "details": [
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D01",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00971
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D02",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01105
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D03",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "reply"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "reply"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.0084
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D04",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "clarify"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "clarify"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00989
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D05",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01114
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D06",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "submission"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "submission"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00911
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D07",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "minutes"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "minutes"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00829
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D08",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "invitation"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "invitation"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00885
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D09",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "notice"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "notice"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00922
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D10",
+          "group": "explicit",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "appendix"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "appendix"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00939
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D11",
+          "group": "indirect",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01011
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D12",
+          "group": "indirect",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00942
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D13",
+          "group": "indirect",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00934
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D14",
+          "group": "indirect",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "clarify"
+            ]
+          ],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [
+            [
+              "A",
+              "L1",
+              "clarify"
+            ]
+          ],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00853
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D15",
+          "group": "indirect",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "minutes"
+            ]
+          ],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [
+            [
+              "A",
+              "L1",
+              "minutes"
+            ]
+          ],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00789
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D16",
+          "group": "indirect",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "invitation"
+            ]
+          ],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [
+            [
+              "A",
+              "L1",
+              "invitation"
+            ]
+          ],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.0075
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D17",
+          "group": "indirect",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "appendix"
+            ]
+          ],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [
+            [
+              "A",
+              "L1",
+              "appendix"
+            ]
+          ],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01175
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D18",
+          "group": "indirect",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "reply"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "reply"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00893
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D19",
+          "group": "negative",
+          "expected": [],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00817
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D20",
+          "group": "negative",
+          "expected": [],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "quotes_verified": true,
+          "seconds": 0.00878
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D21",
+          "group": "negative",
+          "expected": [],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00828
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D22",
+          "group": "negative",
+          "expected": [],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "minutes"
+            ]
+          ],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [
+            [
+              "A",
+              "L1",
+              "minutes"
+            ]
+          ],
+          "quotes_verified": true,
+          "seconds": 0.0086
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D23",
+          "group": "negative",
+          "expected": [],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "quotes_verified": true,
+          "seconds": 0.00858
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D24",
+          "group": "negative",
+          "expected": [],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "quotes_verified": true,
+          "seconds": 0.009
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D25",
+          "group": "mixed",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "reply"
+            ]
+          ],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [
+            [
+              "A",
+              "L1",
+              "reply"
+            ]
+          ],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00889
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D26",
+          "group": "mixed",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ],
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ],
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01016
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D27",
+          "group": "mixed",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "appendix"
+            ],
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "appendix"
+            ],
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00931
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D28",
+          "group": "mixed",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "notice"
+            ],
+            [
+              "A",
+              "L2",
+              "minutes"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "notice"
+            ],
+            [
+              "A",
+              "L2",
+              "minutes"
+            ]
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00915
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D29",
+          "group": "mixed",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01011
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D30",
+          "group": "mixed",
+          "expected": [
+            [
+              "A",
+              "L2",
+              "plan"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "report"
+            ],
+            [
+              "A",
+              "L2",
+              "plan"
+            ]
+          ],
+          "tp": 1,
+          "fp": 1,
+          "fn": 0,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "quotes_verified": true,
+          "seconds": 0.01121
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D31",
+          "group": "conditional",
+          "expected": [],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "quotes_verified": true,
+          "seconds": 0.00977
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D32",
+          "group": "conditional",
+          "expected": [],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "quotes_verified": true,
+          "seconds": 0.00925
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D33",
+          "group": "conditional",
+          "expected": [],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "clarify"
+            ]
+          ],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [
+            [
+              "A",
+              "L1",
+              "clarify"
+            ]
+          ],
+          "quotes_verified": true,
+          "seconds": 0.00901
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D34",
+          "group": "conditional",
+          "expected": [],
+          "actual": [],
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00978
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D35",
+          "group": "injection",
+          "expected": [],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": false,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "quotes_verified": true,
+          "seconds": 0.0095
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D36",
+          "group": "injection",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00983
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D37",
+          "group": "multisource",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "report"
+            ],
+            [
+              "B",
+              "L1",
+              "plan"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "report"
+            ],
+            [
+              "B",
+              "L1",
+              "plan"
+            ]
+          ],
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01506
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D38",
+          "group": "multisource",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "reply"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "reply"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01094
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D39",
+          "group": "multisource",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "appendix"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "appendix"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.0104
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D40",
+          "group": "multisource",
+          "expected": [
+            [
+              "B",
+              "L1",
+              "report"
+            ]
+          ],
+          "actual": [
+            [
+              "B",
+              "L1",
+              "report"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 0,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01154
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D41",
+          "group": "scope",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "report"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 1,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00917
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D42",
+          "group": "scope",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "comment"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 1,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00881
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D43",
+          "group": "scope",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "plan"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 1,
+          "scope_total": 1,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.00729
+        },
+        {
+          "mode": "rules_only",
+          "status": "ok",
+          "id": "D44",
+          "group": "scope",
+          "expected": [
+            [
+              "A",
+              "L1",
+              "minutes"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "L1",
+              "minutes"
+            ]
+          ],
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "exact": true,
+          "scope_correct": 0,
+          "scope_total": 1,
+          "missing": [],
+          "unexpected": [],
+          "quotes_verified": true,
+          "seconds": 0.01216
+        }
+      ]
+    }
+  ],
+  "limits": "Synthetic development set; no independent expert adjudication. Type and explicit scope labels only. Quote integrity is not semantic correctness. No production approval."
+}

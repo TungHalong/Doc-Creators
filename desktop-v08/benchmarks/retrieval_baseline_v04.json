@@ -1,0 +1,215 @@
+{
+  "mode": "lexical",
+  "model": null,
+  "dataset_sha256": "a970b0737778cbb4a7efb270659a74e17206b86cab306ab782f26adcef5b8684",
+  "status": "completed",
+  "cases": [
+    {
+      "id": "R01",
+      "gold": [
+        "S1"
+      ],
+      "ranked": [
+        "S1",
+        "S3"
+      ],
+      "hit1": 1,
+      "recall3": 1.0,
+      "reciprocal_rank": 1.0,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 0.00025847300003079
+    },
+    {
+      "id": "R02",
+      "gold": [
+        "S2"
+      ],
+      "ranked": [
+        "S2",
+        "S1"
+      ],
+      "hit1": 1,
+      "recall3": 1.0,
+      "reciprocal_rank": 1.0,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 7.729399976597051e-05
+    },
+    {
+      "id": "R03",
+      "gold": [
+        "S3"
+      ],
+      "ranked": [
+        "S3",
+        "S1",
+        "S2"
+      ],
+      "hit1": 1,
+      "recall3": 1.0,
+      "reciprocal_rank": 1.0,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 5.894800005989964e-05
+    },
+    {
+      "id": "R04",
+      "gold": [
+        "S1"
+      ],
+      "ranked": [
+        "S3",
+        "S2",
+        "S1"
+      ],
+      "hit1": 0,
+      "recall3": 1.0,
+      "reciprocal_rank": 0.3333333333333333,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 8.345399965037359e-05
+    },
+    {
+      "id": "R05",
+      "gold": [
+        "S2"
+      ],
+      "ranked": [
+        "S2",
+        "S1",
+        "S3"
+      ],
+      "hit1": 1,
+      "recall3": 1.0,
+      "reciprocal_rank": 1.0,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 5.365000015444821e-05
+    },
+    {
+      "id": "R06",
+      "gold": [
+        "S3"
+      ],
+      "ranked": [
+        "S1",
+        "S2"
+      ],
+      "hit1": 0,
+      "recall3": 0.0,
+      "reciprocal_rank": 0,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 0.00015583100002913852
+    },
+    {
+      "id": "R07",
+      "gold": [
+        "S2"
+      ],
+      "ranked": [
+        "S2",
+        "S1",
+        "S3"
+      ],
+      "hit1": 1,
+      "recall3": 1.0,
+      "reciprocal_rank": 1.0,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 7.340799993471592e-05
+    },
+    {
+      "id": "R08",
+      "gold": [
+        "S1"
+      ],
+      "ranked": [
+        "S1",
+        "S3",
+        "S2"
+      ],
+      "hit1": 1,
+      "recall3": 1.0,
+      "reciprocal_rank": 1.0,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 0.00011865599981319974
+    },
+    {
+      "id": "R09",
+      "gold": [
+        "S2",
+        "S3"
+      ],
+      "ranked": [
+        "S2",
+        "S3",
+        "S1"
+      ],
+      "hit1": 1,
+      "recall3": 1.0,
+      "reciprocal_rank": 1.0,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 5.659399994328851e-05
+    },
+    {
+      "id": "R10",
+      "gold": [
+        "S3"
+      ],
+      "ranked": [
+        "S3",
+        "S2",
+        "S1"
+      ],
+      "hit1": 1,
+      "recall3": 1.0,
+      "reciprocal_rank": 1.0,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 5.9687999964808114e-05
+    },
+    {
+      "id": "R11",
+      "gold": [
+        "S2"
+      ],
+      "ranked": [
+        "S3",
+        "S1",
+        "S2"
+      ],
+      "hit1": 0,
+      "recall3": 1.0,
+      "reciprocal_rank": 0.3333333333333333,
+      "no_gold_returned": null,
+      "status": "ok",
+      "seconds": 5.424999972092337e-05
+    },
+    {
+      "id": "R12",
+      "gold": [],
+      "ranked": [],
+      "hit1": null,
+      "recall3": null,
+      "reciprocal_rank": null,
+      "no_gold_returned": false,
+      "status": "ok",
+      "seconds": 3.635400025814306e-05
+    }
+  ],
+  "limits": "Synthetic small ranking test. Retrieval relevance does not establish applicability. No-gold cases are diagnostic; retrieval is not abstention.",
+  "summary": {
+    "cases": 12,
+    "completed": 12,
+    "errors": 0,
+    "positive_cases": 11,
+    "hit1": 0.7272727272727273,
+    "recall3": 0.9090909090909091,
+    "mrr": 0.7878787878787878,
+    "no_gold_returned": 0
+  }
+}

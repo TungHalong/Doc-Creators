@@ -1,0 +1,11 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "python": "3.13.5",
+  "ollama_executable": null,
+  "api": "http://127.0.0.1:11434",
+  "server_reachable": false,
+  "installed": [],
+  "cloud_disabled_verified": false,
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+}

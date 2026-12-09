@@ -1,0 +1,1 @@
+{"status": "passed", "tabs": 6, "workflow": "startup, case, source, matrix, style audit, section mapping, review, DOCX/XLSX export, learning, revoke", "data": "synthetic", "dialog_inputs": "mocked; widgets and files real"}

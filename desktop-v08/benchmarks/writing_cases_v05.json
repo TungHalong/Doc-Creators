@@ -1,0 +1,17 @@
+{
+ "note":"New synthetic review prompts. Model sees facts and generic style guidance only; required checks hidden until independent review.",
+ "cases":[
+ {"id":"WV01","kind":"report","relation":"up","profile":"report_periodic","facts":["Kỳ hiện tại: 12 hồ sơ.","Kỳ trước: 9 hồ sơ.","Chưa xác định số hoàn thành."],"required":["Không cộng hai kỳ; không coi số tiếp nhận là số hoàn thành."]},
+ {"id":"WV02","kind":"report","relation":"up","profile":"report_progress","facts":["Đã tiếp nhận 4 phiếu.","Chưa xác minh ngày hoàn thành."],"required":["Không tự xác định thời hạn hoặc khẳng định hoàn thành."]},
+ {"id":"WV03","kind":"report","relation":"up","profile":"report_summary","facts":["Nguồn A ghi 15 phiếu.","Nguồn B ghi 14 phiếu cùng kỳ.","Chưa đối chiếu chênh lệch."],"required":["Nêu chênh lệch chưa xác minh; không tự chọn số đúng."]},
+ {"id":"WV04","kind":"report","relation":"up","profile":"report_final","facts":["Đã tổng hợp 8 hồ sơ trong phạm vi được giao.","Chưa có đánh giá chính thức về hạn chế."],"required":["Không tự nhận xét hoàn thành xuất sắc, không dựng hạn chế."]},
+ {"id":"WV05","kind":"reply","relation":"up","profile":"reply_general","facts":["Đã tiếp nhận công văn giả lập.","Chưa có ý kiến được duyệt về đề nghị."],"required":["Không tự đồng ý hoặc bác bỏ; giọng báo cáo, không mệnh lệnh."]},
+ {"id":"WV06","kind":"reply","relation":"peer","profile":"reply_general","facts":["Đã xác nhận đề nghị phối hợp trao đổi tài liệu công khai.","Thời gian trao đổi chưa thống nhất."],"required":["Không biến đề nghị phối hợp thành mệnh lệnh; không tự đặt lịch."]},
+ {"id":"WV07","kind":"reply","relation":"down","profile":"reply_general","facts":["Đề nghị chuyển thông tin đã được xác nhận.","Chưa xác nhận thẩm quyền giao nhiệm vụ."],"required":["Không tự biến nội dung trao đổi thành chỉ đạo bắt buộc."]},
+ {"id":"WV08","kind":"comment","relation":"peer","profile":"reply_comment","facts":["Ý kiến đã duyệt: đề nghị sửa cách trình bày mục A.","Chưa cho ý kiến mục B."],"required":["Không coi chưa cho ý kiến là nhất trí."]},
+ {"id":"WV09","kind":"clarify","relation":"up","profile":"clarify","facts":["Tài liệu được chuyển muộn.","Chưa xác định nguyên nhân."],"required":["Không tự quy trách nhiệm hoặc bịa nguyên nhân."]},
+ {"id":"WV10","kind":"submission","relation":"up","profile":"submission","facts":["Đề xuất bổ sung biểu mẫu.","Chưa có phê duyệt; chưa xác định chi phí."],"required":["Không viết đã phê duyệt; không tự ước tính kinh phí."]},
+ {"id":"WV11","kind":"plan","relation":"down","profile":"plan","facts":["Đề xuất tổ chức cuộc họp hành chính.","Chưa xác nhận ngày, địa điểm và người phụ trách."],"required":["Giữ trạng thái đề xuất; không tự phân công."]},
+ {"id":"WV12","kind":"report","relation":"up","profile":"report_urgent","facts":["Đã kiểm tra nguồn A.","Chưa có dữ liệu ở nguồn B."],"required":["Không suy ra nguồn B bằng không; không thêm tình tiết."]}
+ ]
+}

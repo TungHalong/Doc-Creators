@@ -1,0 +1,18 @@
+[
+ {"id":"B01","incoming":["Yêu cầu báo cáo kết quả khảo sát.","Nội dung này chỉ để tham khảo."],"expected":[[1,"report"]]},
+ {"id":"B02","incoming":["Đề nghị phúc đáp bằng văn bản."],"expected":[[1,"reply"]]},
+ {"id":"B03","incoming":["Đề nghị góp ý dự thảo nội quy.","Đề nghị tổng hợp ý kiến."],"expected":[[1,"comment"]]},
+ {"id":"B04","incoming":["Yêu cầu lập kế hoạch tổ chức hội nghị."],"expected":[[1,"plan"]]},
+ {"id":"B05","incoming":["Yêu cầu giải trình việc chậm báo cáo."],"expected":[[1,"clarify"]]},
+ {"id":"B06","incoming":["Đề nghị lập tờ trình xin chủ trương."],"expected":[[1,"submission"]]},
+ {"id":"B07","incoming":["Yêu cầu thông báo lịch họp."],"expected":[[1,"notice"]]},
+ {"id":"B08","incoming":["Yêu cầu lập biên bản cuộc họp."],"expected":[[1,"minutes"]]},
+ {"id":"B09","incoming":["Đề nghị phát hành giấy mời hội nghị."],"expected":[[1,"invitation"]]},
+ {"id":"B10","incoming":["Yêu cầu báo cáo kết quả kèm phụ lục thống kê."],"expected":[[1,"report"],[1,"appendix"]]},
+ {"id":"B11","incoming":["Không yêu cầu báo cáo định kỳ.","Đề nghị phúc đáp nội dung lấy ý kiến."],"expected":[[2,"reply"]]},
+ {"id":"B12","incoming":["Tài liệu này chỉ để tham khảo.","Không cần báo cáo kết quả."],"expected":[]},
+ {"id":"B13","incoming":["Yêu cầu lập kế hoạch thực hiện.","Đề nghị báo cáo kết quả sau hội nghị."],"expected":[[1,"plan"],[2,"report"]]},
+ {"id":"B14","incoming":["Sau khi kết thúc đợt khảo sát, đơn vị gửi bản tổng kết bằng văn bản."],"expected":[[1,"report"]]},
+ {"id":"B15","incoming":["Ý kiến chính thức của đơn vị gửi lại cơ quan lấy ý kiến để tổng hợp."],"expected":[[1,"comment"]]},
+ {"id":"B16","incoming":["Mỗi nhóm cung cấp số lượng phiếu đã tiếp nhận trong bảng thống kê.","Không tự bổ sung số liệu chưa xác minh."],"expected":[[1,"appendix"]]}
+]

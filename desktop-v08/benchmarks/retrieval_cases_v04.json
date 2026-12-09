@@ -1,0 +1,14 @@
+[
+ {"id":"R01","query":"hạn nộp báo cáo khảo sát","gold":["S1"],"passages":{"S1":"Gửi báo cáo khảo sát trước ngày quy định.","S2":"Tổ chức họp về lưu trữ tài liệu.","S3":"Nộp phiếu đăng ký tham gia hội nghị."}},
+ {"id":"R02","query":"đề nghị giải trình hồ sơ chậm","gold":["S2"],"passages":{"S1":"Hồ sơ được sắp xếp theo thứ tự thời gian.","S2":"Giải trình nguyên nhân chậm hoàn thiện hồ sơ.","S3":"Báo cáo kết quả khảo sát định kỳ."}},
+ {"id":"R03","query":"văn bản mời đại biểu dự họp","gold":["S3"],"passages":{"S1":"Biên bản ghi nhận diễn biến cuộc họp.","S2":"Thông báo kết luận của cuộc họp.","S3":"Giấy mời đại biểu tham dự hội nghị."}},
+ {"id":"R04","query":"ai nhận phản hồi dự thảo","gold":["S1"],"passages":{"S1":"Gửi ý kiến góp ý về cơ quan chủ trì soạn thảo.","S2":"Dự thảo được đánh số trang liên tục.","S3":"Báo cáo phản hồi khảo sát chất lượng phục vụ."}},
+ {"id":"R05","query":"số phiếu đã nhận của nhóm X","gold":["S2"],"passages":{"S1":"Nhóm Y đã tiếp nhận 8 phiếu.","S2":"Nhóm X đã tiếp nhận 12 phiếu.","S3":"Quy trình phát phiếu khảo sát."}},
+ {"id":"R06","query":"bản tóm lược sau khi hoàn thành công việc","gold":["S3"],"passages":{"S1":"Hồ sơ công việc đang được lập.","S2":"Kế hoạch thực hiện công việc.","S3":"Báo cáo tổng kết kết quả thực hiện nhiệm vụ."}},
+ {"id":"R07","query":"xin phép trước khi tổ chức hội nghị","gold":["S2"],"passages":{"S1":"Giấy mời được gửi trước hội nghị.","S2":"Lập tờ trình xin chủ trương tổ chức hội nghị.","S3":"Biên bản hội nghị ghi ý kiến đại biểu."}},
+ {"id":"R08","query":"bảng thống kê theo từng nhóm","gold":["S1"],"passages":{"S1":"Phụ lục thống kê số lượng hồ sơ theo nhóm.","S2":"Nhóm trưởng kiểm tra văn bản.","S3":"Bảng danh mục mẫu văn bản."}},
+ {"id":"R09","query":"thông tin về thời gian và địa điểm họp","gold":["S2","S3"],"passages":{"S1":"Biên bản họp cần có phần kết luận.","S2":"Thông báo lịch họp: thời gian tổ chức.","S3":"Địa điểm họp ghi trong thông báo."}},
+ {"id":"R10","query":"thu hồi bản dự thảo đã bị thay thế","gold":["S3"],"passages":{"S1":"Dự thảo mới được gửi lấy ý kiến.","S2":"Lưu bản dự thảo theo từng phiên bản.","S3":"Không sử dụng văn bản cũ sau khi có văn bản thay thế."}},
+ {"id":"R11","query":"điểm khác biệt giữa bản trước và sau duyệt","gold":["S2"],"passages":{"S1":"Phê duyệt mẫu giấy mời.","S2":"So sánh hai phiên bản để rút quy tắc hành văn.","S3":"Lưu bản đã duyệt vào thư mục hồ sơ."}},
+ {"id":"R12","query":"nội dung ngoài phạm vi tài liệu","gold":[],"passages":{"S1":"Lập báo cáo khảo sát.","S2":"Lập kế hoạch hội nghị.","S3":"Tổng hợp bảng phiếu."}}
+]

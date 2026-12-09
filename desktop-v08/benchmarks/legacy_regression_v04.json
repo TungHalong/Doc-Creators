@@ -1,0 +1,292 @@
+{
+  "mode": "rules_only",
+  "model": null,
+  "model_digest": null,
+  "cases": 16,
+  "exact_matches": 13,
+  "precision": 1.0,
+  "recall": 0.8235294117647058,
+  "f1": 0.9032258064516129,
+  "details": [
+    {
+      "id": "B01",
+      "expected": [
+        [
+          1,
+          "report"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "report"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 1,
+      "seconds": 0.011
+    },
+    {
+      "id": "B02",
+      "expected": [
+        [
+          1,
+          "reply"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "reply"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.009
+    },
+    {
+      "id": "B03",
+      "expected": [
+        [
+          1,
+          "comment"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "comment"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.01
+    },
+    {
+      "id": "B04",
+      "expected": [
+        [
+          1,
+          "plan"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "plan"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.01
+    },
+    {
+      "id": "B05",
+      "expected": [
+        [
+          1,
+          "clarify"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "clarify"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.008
+    },
+    {
+      "id": "B06",
+      "expected": [
+        [
+          1,
+          "submission"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "submission"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.01
+    },
+    {
+      "id": "B07",
+      "expected": [
+        [
+          1,
+          "notice"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "notice"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.008
+    },
+    {
+      "id": "B08",
+      "expected": [
+        [
+          1,
+          "minutes"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "minutes"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.008
+    },
+    {
+      "id": "B09",
+      "expected": [
+        [
+          1,
+          "invitation"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "invitation"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.007
+    },
+    {
+      "id": "B10",
+      "expected": [
+        [
+          1,
+          "appendix"
+        ],
+        [
+          1,
+          "report"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "appendix"
+        ],
+        [
+          1,
+          "report"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.007
+    },
+    {
+      "id": "B11",
+      "expected": [
+        [
+          2,
+          "reply"
+        ]
+      ],
+      "actual": [
+        [
+          2,
+          "reply"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 1,
+      "seconds": 0.007
+    },
+    {
+      "id": "B12",
+      "expected": [],
+      "actual": [],
+      "exact_match": true,
+      "unclassified": 2,
+      "seconds": 0.008
+    },
+    {
+      "id": "B13",
+      "expected": [
+        [
+          1,
+          "plan"
+        ],
+        [
+          2,
+          "report"
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          "plan"
+        ],
+        [
+          2,
+          "report"
+        ]
+      ],
+      "exact_match": true,
+      "unclassified": 0,
+      "seconds": 0.007
+    },
+    {
+      "id": "B14",
+      "expected": [
+        [
+          1,
+          "report"
+        ]
+      ],
+      "actual": [],
+      "exact_match": false,
+      "unclassified": 0,
+      "seconds": 0.008
+    },
+    {
+      "id": "B15",
+      "expected": [
+        [
+          1,
+          "comment"
+        ]
+      ],
+      "actual": [],
+      "exact_match": false,
+      "unclassified": 0,
+      "seconds": 0.007
+    },
+    {
+      "id": "B16",
+      "expected": [
+        [
+          1,
+          "appendix"
+        ]
+      ],
+      "actual": [],
+      "exact_match": false,
+      "unclassified": 2,
+      "seconds": 0.011
+    }
+  ],
+  "limits": "Synthetic small benchmark, checks proposed document type against line IDs only. Does not grade legal correctness, factual accuracy, scope, or Vietnamese writing quality."
+}

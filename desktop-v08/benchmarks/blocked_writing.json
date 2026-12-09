@@ -1,0 +1,9 @@
+{
+  "status": "blocked",
+  "model": "qwen3.5:4b",
+  "dataset_sha256": "5912737ed96b6a9cb849801dda3f577f1e18f142720e41956b9120a5b66cfb21",
+  "cases": [],
+  "human_review": "not_performed",
+  "limits": "Automatic checks verify JSON, cited task IDs, number literals; reviewers must judge truth, completeness, tone, scope and citations.",
+  "error": "<urlopen error [Errno 111] Connection refused>"
+}

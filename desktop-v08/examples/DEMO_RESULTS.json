@@ -1,0 +1,59 @@
+[
+  {
+    "kind": "report",
+    "fields": 3,
+    "constraints": 0,
+    "rules": 0,
+    "generated_tests": 9,
+    "result": "passed"
+  },
+  {
+    "kind": "submission",
+    "fields": 3,
+    "constraints": 0,
+    "rules": 0,
+    "generated_tests": 8,
+    "result": "passed"
+  },
+  {
+    "kind": "plan",
+    "fields": 4,
+    "constraints": 1,
+    "rules": 0,
+    "generated_tests": 11,
+    "result": "passed"
+  },
+  {
+    "kind": "decision",
+    "fields": 3,
+    "constraints": 0,
+    "rules": 0,
+    "generated_tests": 8,
+    "result": "passed"
+  },
+  {
+    "kind": "form",
+    "fields": 3,
+    "constraints": 0,
+    "rules": 0,
+    "generated_tests": 9,
+    "result": "passed"
+  },
+  {
+    "kind": "lesson",
+    "fields": 4,
+    "constraints": 0,
+    "rules": 0,
+    "generated_tests": 10,
+    "result": "passed"
+  },
+  {
+    "kind": "form_xlsx",
+    "fields": 2,
+    "constraints": 0,
+    "rules": 1,
+    "generated_tests": 9,
+    "calculated_total": 20,
+    "result": "passed"
+  }
+]

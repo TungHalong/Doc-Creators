@@ -1,0 +1,27 @@
+{
+  "schema": "v04",
+  "dataset_sha256": "9fdd02ded469d3c4924eb10b41b49dbcdba96f919169599822614cc1930412a6",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "python": "3.13.5",
+    "ollama_executable": null,
+    "api": "http://127.0.0.1:11434",
+    "server_reachable": false,
+    "installed": [],
+    "cloud_disabled_verified": false,
+    "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "model": "qwen3.6:27b",
+  "repeat": 1,
+  "num_ctx": 8192,
+  "code_hashes": {
+    "model_eval.py": "8e211e2d50e8256311e84ff431981a140eaaa5ca87a748a452dbe59b7439a6e2",
+    "reasoning.py": "624b9bceea731eaa4b45e0e639bcc97a5850ae5c21ca1f01e39b64032b413615",
+    "core.py": "fd82a8549093de58ea32c003f68ecfd0bd4fd1f5b86131205c227f1607f3b0d9"
+  },
+  "status": "blocked",
+  "runs": [],
+  "limits": "Synthetic development set; no independent expert adjudication. Type and explicit scope labels only. Quote integrity is not semantic correctness. No production approval.",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+}

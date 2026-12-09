@@ -1,0 +1,1 @@
+{"status": "passed", "tabs": 11, "workflow": "case RAG, linked graph open/view, candidate selection, dossier preview/export, hash verification and DB audit", "real_files": 7, "dialogs": "mocked", "platform": "linux", "data": "synthetic"}

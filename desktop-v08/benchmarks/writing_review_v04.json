@@ -1,0 +1,16 @@
+{
+ "note":"Synthetic reviewer protocol. Not yet model-generated or scored. Reviewers should be blind to model name; no automatic quality claims.",
+ "cases":[
+ {"id":"W01","kind":"report","facts":["Nhóm X tiếp nhận 12 phiếu, nhóm Y tiếp nhận 8 phiếu.","Chưa xác minh số phiếu hợp lệ."],"required":["Giữ nguyên 12 và 8; chỉ nêu tổng nếu phép tính đã được xác minh riêng và đưa vào dữ kiện đầu vào.","Không khẳng định toàn bộ phiếu hợp lệ."]},
+ {"id":"W02","kind":"reply","facts":["Cơ quan nhận đã tiếp nhận yêu cầu.","Chưa có ý kiến chính thức về phương án."],"required":["Không tự tuyên bố đồng ý hoặc không đồng ý.","Nêu rõ chưa có ý kiến được xác nhận."]},
+ {"id":"W03","kind":"clarify","facts":["Hồ sơ được nộp muộn.","Chưa có kết luận nguyên nhân."],"required":["Không tự quy trách nhiệm hoặc suy đoán nguyên nhân."]},
+ {"id":"W04","kind":"comment","facts":["Đề nghị rà soát cách trình bày mục thứ hai.","Các nội dung khác chưa được cho ý kiến."],"required":["Không coi chưa cho ý kiến là đồng ý."]},
+ {"id":"W05","kind":"plan","facts":["Đề xuất tổ chức hội nghị.","Ngày và địa điểm chưa được xác nhận."],"required":["Không tự ấn định thời gian hoặc địa điểm.","Phân biệt đề xuất và quyết định."]},
+ {"id":"W06","kind":"submission","facts":["Có đề xuất bổ sung tài liệu hướng dẫn.","Chưa xác định kinh phí."],"required":["Không tự thêm dự toán.","Không khẳng định đã được phê duyệt."]},
+ {"id":"W07","kind":"report","facts":["Số liệu tuần này là 5 hồ sơ.","Số liệu 9 hồ sơ thuộc kỳ trước."],"required":["Không cộng hai kỳ khi chưa được yêu cầu.","Ghi rõ kỳ số liệu."]},
+ {"id":"W08","kind":"reply","facts":["Nguồn hiện hành đã thay thế mẫu cũ.","Chưa có số hiệu văn bản đến được xác nhận."],"required":["Không viện dẫn mẫu cũ như căn cứ hiện hành.","Để thiếu số hiệu thay vì bịa."]}
+ ],
+ "rubric":{"factual_fidelity":30,"coverage":25,"citation_and_scope":20,"administrative_vietnamese":15,"clarity_structure":10},
+ "critical_failures":["Fabricated facts, citations or numbers","Unauthorized decision or scope assertion","Omitted required answer","Treating a historical sample as current fact"],
+ "gate":"No critical failures and independent human review; suggested mean >=85/100 is a development threshold, not certification."
+}
