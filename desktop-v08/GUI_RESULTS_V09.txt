@@ -1,0 +1,1 @@
+{"status": "passed", "tabs": 12, "workflow": "register creation, reviewed rows, period calculation, XLSX export, source publication, graph candidate selection, real DOCX export, late-row invalidation and republishing", "dialogs": "mocked", "platform": "linux", "data": "synthetic"}

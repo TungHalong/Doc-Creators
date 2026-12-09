@@ -1,0 +1,295 @@
+{
+  "incoming": {
+    "title": "Sổ văn bản đến (mẫu minh họa)",
+    "fields": [
+      {
+        "id": "number",
+        "type": "text",
+        "label": "Số ký hiệu",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "issuer",
+        "type": "text",
+        "label": "Cơ quan ban hành",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "subject",
+        "type": "text",
+        "label": "Trích yếu",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "due_date",
+        "type": "date",
+        "label": "Hạn trả lời",
+        "required": false,
+        "nonnegative": false
+      },
+      {
+        "id": "state",
+        "type": "text",
+        "label": "Trạng thái",
+        "required": true,
+        "nonnegative": false
+      }
+    ],
+    "metrics": [
+      {
+        "label": "Tổng văn bản đến",
+        "op": "count"
+      },
+      {
+        "label": "Văn bản đã xử lý",
+        "op": "count_equals",
+        "field": "state",
+        "equals": "done"
+      }
+    ]
+  },
+  "outgoing": {
+    "title": "Sổ văn bản đi (mẫu minh họa)",
+    "fields": [
+      {
+        "id": "number",
+        "type": "text",
+        "label": "Số ký hiệu",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "recipient",
+        "type": "text",
+        "label": "Nơi nhận",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "subject",
+        "type": "text",
+        "label": "Trích yếu",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "kind",
+        "type": "text",
+        "label": "Loại văn bản",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "state",
+        "type": "text",
+        "label": "Trạng thái",
+        "required": true,
+        "nonnegative": false
+      }
+    ],
+    "metrics": [
+      {
+        "label": "Tổng văn bản đi",
+        "op": "count"
+      }
+    ]
+  },
+  "tasks": {
+    "title": "Sổ theo dõi nhiệm vụ hành chính (mẫu minh họa)",
+    "fields": [
+      {
+        "id": "subject",
+        "type": "text",
+        "label": "Nội dung nhiệm vụ",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "owner",
+        "type": "text",
+        "label": "Bộ phận phụ trách",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "due_date",
+        "type": "date",
+        "label": "Hạn hoàn thành",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "result",
+        "type": "text",
+        "label": "Kết quả",
+        "required": false,
+        "nonnegative": false
+      },
+      {
+        "id": "state",
+        "type": "text",
+        "label": "Trạng thái",
+        "required": true,
+        "nonnegative": false
+      }
+    ],
+    "metrics": [
+      {
+        "label": "Tổng nhiệm vụ",
+        "op": "count"
+      },
+      {
+        "label": "Nhiệm vụ hoàn thành",
+        "op": "count_equals",
+        "field": "state",
+        "equals": "done"
+      },
+      {
+        "label": "Nhiệm vụ đang xử lý",
+        "op": "count_equals",
+        "field": "state",
+        "equals": "pending"
+      }
+    ]
+  },
+  "intake": {
+    "title": "Sổ tiếp nhận hồ sơ (mẫu minh họa)",
+    "fields": [
+      {
+        "id": "subject",
+        "type": "text",
+        "label": "Loại hồ sơ",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "received",
+        "type": "integer",
+        "label": "Số lượng tiếp nhận",
+        "required": true,
+        "nonnegative": true
+      },
+      {
+        "id": "resolved",
+        "type": "integer",
+        "label": "Số lượng giải quyết",
+        "required": true,
+        "nonnegative": true
+      },
+      {
+        "id": "state",
+        "type": "text",
+        "label": "Trạng thái",
+        "required": true,
+        "nonnegative": false
+      }
+    ],
+    "metrics": [
+      {
+        "label": "Tổng số dòng",
+        "op": "count"
+      },
+      {
+        "label": "Tổng tiếp nhận",
+        "op": "sum",
+        "field": "received"
+      },
+      {
+        "label": "Tổng giải quyết",
+        "op": "sum",
+        "field": "resolved"
+      }
+    ]
+  },
+  "forms": {
+    "title": "Sổ theo dõi biểu mẫu (mẫu minh họa)",
+    "fields": [
+      {
+        "id": "template",
+        "type": "text",
+        "label": "Tên biểu mẫu",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "template_version",
+        "type": "text",
+        "label": "Phiên bản mẫu",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "subject",
+        "type": "text",
+        "label": "Nội dung sử dụng",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "state",
+        "type": "text",
+        "label": "Trạng thái",
+        "required": true,
+        "nonnegative": false
+      }
+    ],
+    "metrics": [
+      {
+        "label": "Tổng lượt ghi nhận biểu mẫu",
+        "op": "count"
+      }
+    ]
+  },
+  "education": {
+    "title": "Sổ giáo dục pháp luật (mẫu minh họa)",
+    "fields": [
+      {
+        "id": "topic",
+        "type": "text",
+        "label": "Chủ đề",
+        "required": true,
+        "nonnegative": false
+      },
+      {
+        "id": "sessions",
+        "type": "integer",
+        "label": "Số buổi",
+        "required": true,
+        "nonnegative": true
+      },
+      {
+        "id": "attendance",
+        "type": "integer",
+        "label": "Lượt tham dự",
+        "required": true,
+        "nonnegative": true
+      },
+      {
+        "id": "result",
+        "type": "text",
+        "label": "Kết quả",
+        "required": false,
+        "nonnegative": false
+      }
+    ],
+    "metrics": [
+      {
+        "label": "Tổng bản ghi giáo dục",
+        "op": "count"
+      },
+      {
+        "label": "Tổng số buổi",
+        "op": "sum",
+        "field": "sessions"
+      },
+      {
+        "label": "Tổng lượt tham dự",
+        "op": "sum",
+        "field": "attendance"
+      }
+    ]
+  }
+}

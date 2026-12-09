@@ -116,6 +116,8 @@ class Workspace:
         old=self.get('source',id);payload={k:v for k,v in old.items() if k not in ('id','version','digest','reviewer')};payload['status']='revoked';return self.put('source',id,payload,reviewer)
     def source_ok(self,s,as_of):
         if not valid_date(as_of):raise ValueError('Ngày đối chiếu không hợp lệ')
+        # V0.9 derived register facts need the register-aware freshness gate.
+        if 'register_summary' in s and not getattr(self,'register_links',False):return False
         return s['status']=='active' and (not s['effective_from'] or s['effective_from']<=as_of) and (not s['effective_to'] or as_of<=s['effective_to'])
     def search(self,query,as_of,limit=15,roles=None,source_ids=None):
         q=tokens(query);hits=[]
