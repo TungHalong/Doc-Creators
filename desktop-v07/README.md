@@ -1,0 +1,5 @@
+# V0.7 desktop extension
+
+These two Python modules are the tested delta against the owner-delivered V0.6 Skill Factory archive. Copy them into the extracted V0.6 root (next to core.py and app_v06.py) and run `python app_v07.py`. The complete cumulative Python archive and tests are delivered separately. This directory is not a standalone installation. Synthetic data only. The public repository must not contain internal records.
+
+Multi-source review: explicit case snapshot, source roles, exact anchors, conditional/negative/change/indirect flags, reviewer-confirmed relations, simple label-value conflicts, complete paragraph review, matrix coverage and product-specific drafts. 289 Python tests passed (257 regression + 32 new); one Linux Xvfb GUI workflow passed with real DOCX/XLSX exports, mocked dialogs. No actual LLM inference, Mac ARM64 test, cross-template data graph, or security certification. Legacy flows remain available and are not universally gated by the new review engine. The new tab uses editable JSON; semantic interpretation and authority must be checked by a human.
